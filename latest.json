@@ -5,7 +5,7 @@
   "platforms": {
     "windows-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUelVoNUZwcG45dVZDbFBFSU1hU3daaW1QRVNmdHdUd01rTzBLczZqWEhHTHV5bFBzbXBOdWEvNklOcmZLZGt6bjJiMmFwbkxMNUltVjErZmdrL21nc1IvUHhvRms0UndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDYxNjg1CWZpbGU6QSBXaGlzcGVyXzAuMTMuNV94NjQtc2V0dXAuZXhlCkliNjdsRnQ3UGVURTBBN1VsY1NpanQrT3lUUXU5UkVNeHkvZlpvb3ViZGZtTUEwNHM4N0Zva09JeC9HQ3dkM1F3dXhhRk9JYW55K045UE9zdkhVQUFBPT0K",
-      "url": "https://github.com/adel2027/a-whisper-updates/releases/download/v0.13.5/A-Whisper_0.13.5_x64-setup.exe"
+      "url": "https://adel2027.github.io/a-whisper-updates/A-Whisper_0.13.5_x64-setup.exe"
     }
   }
 }

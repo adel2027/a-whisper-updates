@@ -1,0 +1,11 @@
+{
+  "version": "0.13.4",
+  "notes": "## The rail comes back\n\nThe control that put the sidebar away could not bring it back. It sat inside the\nwindow's drag band, so the click went to the window instead of the button: it\ndrew correctly and did nothing. Both ways back now live below that band. Hover\nthe left edge and a grip appears down the side; a click anywhere on it opens the\nrail at once. The icon above the content works too.",
+  "pub_date": "2026-12-23T19:03:57Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUelVoNUZwcG45dVhzOUFYRUxOdVZlTlAzMDJsVzJsWTFEMVRzNXVCbW02Y0M1YWxDakphaFdGS25VSDZIeGMrU0s2WWVlclk5SWFQbEJGRUZRMHQvYWp5NDhVYlEyTVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDUxMzQ4CWZpbGU6QSBXaGlzcGVyXzAuMTMuNF94NjQtc2V0dXAuZXhlCmJ2Qy9DYXcvRCtoQ3gzQTZ6RkhxMlYvdzdWZDB0QUVoRERXTUpXWkZWMzRhRVlmOFYrVHlDT1plTFJtajB2VTh0eGQ4bmp2ejRkZm1VYml0TWdrREJBPT0K",
+      "url": "https://adel2027.github.io/a-whisper-updates/A-Whisper_0.13.4_x64-setup.exe"
+    }
+  }
+}

@@ -1,11 +1,11 @@
 {
-  "version": "0.13.7",
-  "notes": "## Models tells you where they are\n\nThe Models page names the folder your models actually live in, under \"On this\ncomputer\", and opens it in one click. If you have put your own files in the\nmodels folder, that is the one it opens. If you have not, it opens the folder\nthe app's own downloads land in, so it never opens an empty one.\n\nThe fold at the bottom of About says More details now, instead of a raw\nplaceholder.",
-  "pub_date": "2026-12-24T08:45:04Z",
+  "version": "0.13.8",
+  "notes": "## The update check answers\n\nPressing Check for updates used to be able to do nothing at all: if the request\nfailed, the app swallowed the error and the button went back to looking idle.\nIt now shows that it is checking, gives up after twelve seconds instead of\nwaiting forever, and says what happened: Up to date, Update available with an\ninstall button, or Update check failed, which you can press again. The detail is\non hover.\n\nThe check also has two places to ask now: the CDN first, GitHub second, so one\nhost being slow or down is not a dead button.\n\n## Models tells you where they are\n\nThe Models page names the folder your models actually live in, under \"On this\ncomputer\", and opens it in one click. If you have put your own files in the\nmodels folder, that is the one it opens. If you have not, it opens the folder\nthe app's own downloads land in, so it never opens an empty one.\n\nThe fold at the bottom of About says More details now, instead of a raw\nplaceholder.",
+  "pub_date": "2026-12-24T10:06:18Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUelVoNUZwcG45dVd0em82M3hwdmxabFE5OXlMY2M3ZTlyMzFCSnNLM0lvWmVqK1I0YjVUb0Z6MGN2aUcvTjFFS1doSHkrcDRCYW9XOEplbG5Tc1V0eFBoTCt6MysyVWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTAwNjc5CWZpbGU6QSBXaGlzcGVyXzAuMTMuN194NjQtc2V0dXAuZXhlCjlqQjZWazZjdExGTlVIYllZN0ozdXhsTGYzcVFFKy9PZDFJMVZ3TmZQZkRjRllVZW9jeklQcjhsRkpSemc0MVhQUzRiajZVa0l4bGYrMnNWTisrRkJBPT0K",
-      "url": "https://adel2027.github.io/a-whisper-updates/A-Whisper_0.13.7_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUelVoNUZwcG45dWZtWU0zS3FxVVRiMVRIb2NqUTZERzJPcWkvWTJaMHFSRHljZy84b3BKWE9XczRxNitHVVMyZXF3QUNBSDJ2RlBkSXY4bWFXek5RSmtiSzdoVmQyUlFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTA1MDY3CWZpbGU6QSBXaGlzcGVyXzAuMTMuOF94NjQtc2V0dXAuZXhlCnh0YnU2ZURHWm0rbHphRkZDZXFjR01UbHJDTlVKSk5NTitaOXJ3UXB1a0sxYnE4YWc4VDNXQ0ZrZDU1Sk9YVzltaWg4Q09jZ0VCdkZ2SEJjYy9POUJBPT0K",
+      "url": "https://adel2027.github.io/a-whisper-updates/A-Whisper_0.13.8_x64-setup.exe"
     }
   }
 }
